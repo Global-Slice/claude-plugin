@@ -13,6 +13,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - OpenAI package 1.0.2 resolves the portal findings "App icon required" and "Incomplete review information": adds `assets/logo.png` (`interface.logo` / `interface.composerIcon`) and 5 positive + 3 negative review test cases.
 
+- Claude plugin directory findings: set `privacyPolicyUrl` in `.claude-plugin/plugin.json` (`PRIVACY_URL_MISSING`) and moved the icon from `assets/logo.png` to `.claude-plugin/icon.png` (`ICON_PLACED_ELSEWHERE`). `scripts/build-release-codex.sh` still packages it as `assets/logo.png`, so the OpenAI package is unchanged.
+
 ### Added
 
 - `plugins/slice-global/.codex-plugin/plugin.json` and `scripts/build-release-codex.sh` so the OpenAI package is built from this repo instead of edited by hand.

@@ -10,6 +10,7 @@
   "homepage": "https://github.com/Global-Slice/claude-plugin",
   "repository": "https://github.com/Global-Slice/claude-plugin",
   "license": "MIT",
+  "privacyPolicyUrl": "https://www.sliceglobal.com/privacy",
   "keywords": [
     "slice",
     "cap-table",
