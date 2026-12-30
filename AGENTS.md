@@ -19,9 +19,10 @@ claude-plugin/
 │   └── validate-versions.sh                  # Keep marketplace.json + plugin.json in sync
 ├── plugins/slice-global/                     # The slice-global plugin
 │   ├── .claude-plugin/plugin.json            # Plugin manifest (canonical version source)
+│   ├── .claude-plugin/icon.png               # Icon for the Claude directory listing, square PNG 512–2048 px (not shipped in either zip)
 │   ├── .codex-plugin/plugin.json             # OpenAI (ChatGPT/Codex) manifest — must keep "mcpServers": "./.mcp.json"
 │   ├── .mcp.json                             # MCP server config (Slice HTTP endpoint), shared by both manifests
-│   ├── assets/logo.png                       # App icon for the OpenAI listing (not shipped in the Claude zip)
+│   ├── assets/logo.png                       # App icon for the OpenAI listing; .codex-plugin/plugin.json points here, so keep it in the repo (not shipped in the Claude zip)
 │   └── skills/                               # Claude skills (one folder per skill)
 ├── AGENTS.md                                 # This file
 ├── CHANGELOG.md                              # Keep-a-Changelog format

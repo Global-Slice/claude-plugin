@@ -3,13 +3,14 @@
   "description": "Read-only access to your Slice cap table, securities, ownership, compliance, workflows, valuations, and equity plans via the Slice MCP server.",
   "version": "1.0.1",
   "author": {
-    "name": "Slice Global Equity",
+    "name": "Slice Global, Inc.",
     "email": "support@sliceglobal.com",
     "url": "https://www.sliceglobal.com"
   },
   "homepage": "https://github.com/Global-Slice/claude-plugin",
   "repository": "https://github.com/Global-Slice/claude-plugin",
   "license": "MIT",
+  "privacyPolicyUrl": "https://www.sliceglobal.com/privacypolicy-document",
   "keywords": [
     "slice",
     "cap-table",
