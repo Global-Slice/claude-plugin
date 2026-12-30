@@ -21,6 +21,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Publisher name in the Claude plugin manifest, marketplace manifest, README, and LICENSE is now the legal name, "Slice Global, Inc." (was "Slice Global Equity").
+
 - The OpenAI package version is no longer tied to the Claude plugin version; it is bumped per portal upload.
 
 ## [1.0.0] - 2026-05-19

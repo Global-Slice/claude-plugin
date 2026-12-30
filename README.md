@@ -1,6 +1,6 @@
 # Slice plugins for Claude Code
 
-Official [Claude Code](https://code.claude.com) plugins published by [Slice Global Equity](https://www.sliceglobal.com).
+Official [Claude Code](https://code.claude.com) plugins published by [Slice Global, Inc.](https://www.sliceglobal.com).
 
 This repository is a Claude Code [plugin marketplace](https://code.claude.com/docs/en/plugin-marketplaces). It currently ships a single plugin:
 
@@ -94,4 +94,4 @@ If the issue persists, please contact [support@sliceglobal.com](mailto:support@s
 
 ## License
 
-[MIT](./LICENSE) — © 2026 Slice Global Equity.
+[MIT](./LICENSE) — © 2026 Slice Global, Inc.
